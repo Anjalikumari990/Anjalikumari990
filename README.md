@@ -17,8 +17,8 @@ Generative AI · Agentic AI · LLM evaluation · Retrieval-Augmented Generation 
 
 ## Technical toolkit
 
-- **Languages:** Python, Java, C, SQL
-- **AI/ML:** Scikit-learn, NumPy, Pandas, LLM applications, RAG
+- **Languages:** Python, Java, C++, SQL, JavaScript
+- **AI/ML:** Scikit-learn, NumPy, Pandas, LLM applications, RAG, LangChain, LlamaIndex
 - **Backend & tools:** FastAPI, Flask, REST APIs, Streamlit, SQLite, Git, GitHub
 
 ## Learning focus
